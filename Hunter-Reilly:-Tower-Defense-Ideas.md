@@ -3,12 +3,12 @@ So here are some ideas that I have for our tower defense game. These are just so
 
 **---THREE GAME MODES---**   
 **Campaign**  
-This mode could be a simple level progression system, where each level gets harder and harder. However, I think it would be interesting if we could have some sort "dynamic" level system where loosing doesn't mean you have to do the exact same level again (something akin to the Total War series).  
+This mode could be a simple level progression system, where each level gets harder and harder. However, I think it would be interesting if we could have some sort of "dynamic" level system where loosing doesn't mean you have to do the exact same level again (something akin to the Total War series).  
   
 
 
 **Skirmish**  
-This would be a mode where you select a map, a difficulty level for a computer player, and then fight them. You might also be able to select starting resource (I'll talk about this later).
+This would be a mode where you select a map, a difficulty level for a computer player, and then fight them. You might also be able to select starting resources (I'll talk about this later).
 
 
 
@@ -21,17 +21,22 @@ In this game mode, one would face endless waves of enemies until they die. All t
 **---GAME MECHANICS---**   
 **Character Controlled Game**   
 What I mean by this is that towers are placed by a PC (player controlled) character. The view of this character would be top down, similar to the older Zelda games, Pokemon, etc. However, the camera would always stay directly above the player.  
-Although I'd like to use a grid system for placing towers, it would be awesome to keep the player unrestricted from a grid, allowing more fluid camera movements. Along with this, the player would have a weapon of some sort that would allow him to attack enemies. I would hope this weapon would deal considerable damage so that the player really had to prioritize resource gathering and fighting.  
+Although I'd like to use a grid system for placing towers, it would be awesome to keep the player unrestricted from the grid, allowing more fluid camera and player movements. Along with this, the player could have a weapon of some sort that would allow him to attack enemies. I would hope this weapon would deal considerable damage so that the player really had to prioritize resource gathering vs. fighting.  
 
 
 **Resources**   
-Throughout the map, I would like there to be various resources that had to be acquired in order to build towers and turrets (he might also be able to use these resources to upgrade the damage of him weapon). The acquisition of these resources would be through a simply mining animation (or possibly some sort of minigame?).   
-It would be the PCs responsibility to decide whether or not it was better to fight the enemy are mine for resources.
+Throughout the map, I would like there to be various resources that had to be acquired in order to build towers and turrets (he might also be able to use these resources to upgrade the damage of his weapon). The acquisition of these resources would be through a simple mining animation (or possibly some sort of minigame?).   
+It would be the PCs responsibility to decide whether or not it was better to fight the enemy or mine for resources.
 
 
 **Towers and Tower Placement**  
 I don't have any particular ideas for the towers, as this should probably be a group decision. But I do think we need the basic ranged tower, melee tower, and wall tower.   
 As for placement, this would be done on a grid system where the player would have to be a certain amount of grid spaces away to build the tower. This might vary, depending on the tower.   
+Towers could also be upgradable. This would consume resources, but it would makes the towers more and more powerful.  
+
+
+**Tower Limiter**   
+We could use a system similar to Dungeon Defenders where each tower placed has a certain unit amount associated with it. That way the player couldn't place 1000 towers. This could vary by level.  
 
 
 **Minimap**  
@@ -49,6 +54,10 @@ This is what the player is protecting. Unlike traditional tower defense games, w
 
 **Various Biomes**  
 It would be great to have desert, forest, ice, rock, mountain, etc. levels. Although we most likely would not be able to do all of these, it would be great if we could have a few to choose from. Also, it would mainly just be re-texturing of already created assets to make these different biomes. Not too difficult.
+
+
+**Level Size**    
+Level size will most likely be different from level to level. This could make some levels much tougher than others, depending on the amount of resources, how far apart they are, how many paths the enemies can take, what kind of conditions are present on the map, etc.
 
 
 **---ENEMIES MECHANICS---**  
