@@ -14,3 +14,8 @@ This would be a mode where you select a map, a difficulty level for a computer p
 
 **Survival**   
 In this game mode, one would face endless waves of enemies until they die. All that would be selected is the map and starting resources for this mode.
+
+   
+   
+
+**---Gameplay Mechanics---***   
