@@ -39,7 +39,7 @@ I think we should have a minimap, as the levels could get quite large.
 
 
 **---LEVEL DESIGN---**   
-**Multiple Paths**
+**Multiple Paths**   
 This is critical to the design of the levels. There must be multiple options for the enemy units to enter the map and attack.   
 
 
