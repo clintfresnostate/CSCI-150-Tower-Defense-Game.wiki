@@ -36,7 +36,7 @@ Towers could also be upgradable. This would consume resources, but it would make
 
 
 **Tower Limiter**   
-We could use a system similar to Dungeon Defenders where each tower placed has a certain unit amount associated with it. That way the player couldn't place 1000 towers. This could vary by level.  
+We could use a system similar to Dungeon Defenders where each tower placed has a certain unit amount associated with it. With this unit count, there would be a cap that only allowed a total unit count of 100, for instance. Once this limit was reached, the PC could no longer place towers. This unit cap could vary by level.  
 
 
 **Minimap**  
