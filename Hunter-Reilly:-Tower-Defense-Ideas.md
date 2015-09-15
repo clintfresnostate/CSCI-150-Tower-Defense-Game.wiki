@@ -52,7 +52,7 @@ It would be great to have desert, forest, ice, rock, mountain, etc. levels. Alth
 
 
 **---ENEMIES MECHANICS---**  
-**Pathing VS Dynamic Movement**
+**Pathing VS Dynamic Movement**   
 Although it would be awesome to have dynamic movement, I have no idea how hard it would be to do. Therefor, I have no idea how long it would take to implement. Because of this, we should probably start with direct paths that the enemy takes on each level.  
 
 
