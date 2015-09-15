@@ -49,7 +49,7 @@ I think we should have a minimap, as the levels could get quite large.
 This is critical to the design of the levels. There must be multiple options for the enemy units to enter the map and attack.   
 
 
-**Strongholds**   
+**Fortress**   
 This is what the player is protecting. Unlike traditional tower defense games, where you lose when the enemies reach the other side, they will instead have to destroy this building. This would be similar to how Dota 2 functions.   
 
 
