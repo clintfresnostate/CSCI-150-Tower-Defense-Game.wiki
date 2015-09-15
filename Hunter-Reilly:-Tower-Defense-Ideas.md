@@ -1,7 +1,7 @@
 So here are some ideas that I have for our tower defense game. These are just some rough concepts, but hopefully we can flesh them out in our lab session.  
 
 
-**---THREE GAME MODES---** 
+**---THREE GAME MODES---**   
 **Campaign**  
 This mode could be a simple level progression system, where each level gets harder and harder. However, I think it would be interesting if we could have some sort "dynamic" level system where loosing doesn't mean you have to do the exact same level again (something akin to the Total War series).  
   
