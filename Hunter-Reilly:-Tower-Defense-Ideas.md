@@ -32,7 +32,8 @@ It would be the PCs responsibility to decide whether or not it was better to fig
 **Towers and Tower Placement**  
 I don't have any particular ideas for the towers, as this should probably be a group decision. But I do think we need the basic ranged tower, melee tower, and wall tower.   
 As for placement, this would be done on a grid system where the player would have to be a certain amount of grid spaces away to build the tower. This might vary, depending on the tower.   
-Towers could also be upgradable. This would consume resources, but it would makes the towers more and more powerful.  
+Towers could also be upgradable. This would consume resources, but it would makes the towers more and more powerful.   
+Towers could also be customizable. You could set them to target certain enemies, fire within a certain radius, etc.   
 
 
 **Tower Limiter**   
