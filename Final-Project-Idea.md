@@ -8,7 +8,7 @@ The theme of this game would be located in space with a celestial background. Th
 
 **Turrets**
 
-Turrets will be classified also by their color. For example if a turret has 5.0 blue damage, then it would do 5 damage to an all blue enemy.  If the enemy was Green, for example it would only end up doing 5 damage to the blue portion of the green enemy.  This would result in the green enemy getting its blue sucked out of it and turning slightly more yellow.
+Turrets will be classified also by their color. For example if a turret has 5.0 blue damage, then it would do 5 damage to an all blue enemy.  If the enemy was Green, for example it would only end up doing 5 damage to the blue portion of the green enemy.  This would result in the green enemy getting its blue sucked out of it and turning slightly more yellow. Damage would be based off of RGB color scale (0-255). 
 
 *Example Turrets*  
 -Primary color Turrets (The best in the game because they deal the most direct damage to RBY/RBG): Red, Blue, Yellow    
@@ -26,7 +26,7 @@ There will be a boss wave every 10 rounds. The boss will be white colored since 
 
 **Map**
 
-The map will consist of a custom grid layout made by us. It will not be a uniform square, but more of a jagged random shape.  Pathing will be in the form of manipulating mirrors in a 45 degree fashion with the light beams coming through not being able to cross over each other. This will allow creativity and strategy by the player. The player will be able to click on an individual tile grid and pick what he/she wants to build (Either Turret or Mirror)
+The map will consist of a static layout with no user placement.  The AI pathing will be decided in a random fashion.  Mirrors will be fixed in place and will redirect the pathing of the light in 45 degree increments.  The user will have to build towers without knowing the exact pathing direction.
 
 **Resources**
 
